@@ -1,12 +1,18 @@
-### Hi there 👋 you have found good karma, and with that, some cyber security resources.
+$ whoami
+Michalis Michalos (cyb3rmik3) // Sr Cloud Solution Architect, Microsoft
 
-I'm Michalis Michalos (aka cyb3rmik3) and in this github you will find primarly KQL queries associated to Microsoft Defender XDR (Formerly known as 365 Defender) and Microsoft Sentinel as well as notes and resources for various cyber security tools that I use for investigations and analysis.
+$ id
+Europe South Threat Protection Lead — SIEM & XDR / AI Security
 
-##### Specializations
-<div id="badges">
-  <img alt="Static Badge" src="https://img.shields.io/badge/Incident%20Response-purple">
-  <img alt="Static Badge" src="https://img.shields.io/badge/Digital%20Forensics-purple">
-  <img alt="Static Badge" src="https://img.shields.io/badge/Cyber%20Threat%20Intelligence-purple">
+$ cat ./background.txt
+15+ years in ICT · cybersecurity since 2019 · ex-AB-CSIRT, Alpha Bank
+
+$ cat ./credentials.txt
+MSc Networking & Data Comms (Kingston) · MBA (HOU)
+SC-200 · CyberOps Associate · MITRE ATT&CK Defender · former Microsoft MVP
+
+$ cat ./why_this_repo.sh
+I help enterprises strengthen their defenses — then publish the test cases I used to break my own. _
 
 ---
 
