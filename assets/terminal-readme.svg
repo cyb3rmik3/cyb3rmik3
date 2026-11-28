@@ -1,0 +1,43 @@
+<svg viewBox="0 0 820 400" xmlns="http://www.w3.org/2000/svg" font-family="'SF Mono', 'Fira Code', 'Consolas', 'Courier New', monospace">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; }
+      .chrome { fill: #161b22; }
+      .dot { }
+      .prompt { fill: #7ee787; font-weight: 600; }
+      .cmd { fill: #79c0ff; }
+      .out { fill: #c9d1d9; }
+      .comment { fill: #8b949e; font-style: italic; }
+      .accent { fill: #d2a8ff; }
+      .txt { font-size: 15px; }
+    </style>
+  </defs>
+
+  <!-- window -->
+  <rect x="0" y="0" width="820" height="400" rx="12" class="bg"/>
+  <rect x="0" y="0" width="820" height="36" rx="12" class="chrome"/>
+  <rect x="0" y="24" width="820" height="12" class="chrome"/>
+  <circle cx="24" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="18" r="6" fill="#27c93f"/>
+  <text x="410" y="23" text-anchor="middle" fill="#8b949e" font-size="12">mmihalos@cyb3rmik3 — bash</text>
+
+  <!-- body -->
+  <g class="txt">
+    <text x="24" y="72"><tspan class="prompt">$ </tspan><tspan class="cmd">whoami</tspan></text>
+    <text x="24" y="98" class="out">Michalis Michalos (cyb3rmik3)  <tspan class="comment">// Senior Cloud Solution Architect, Microsoft</tspan></text>
+
+    <text x="24" y="136"><tspan class="prompt">$ </tspan><tspan class="cmd">id</tspan></text>
+    <text x="24" y="162" class="accent">Europe South Threat Protection Lead — SIEM &amp; XDR (Sentinel + Defender XDR)</text>
+
+    <text x="24" y="200"><tspan class="prompt">$ </tspan><tspan class="cmd">cat ./background.txt</tspan></text>
+    <text x="24" y="226" class="out">15+ years in ICT · cybersecurity since 2019 · ex-AB-CSIRT, Alpha Bank</text>
+
+    <text x="24" y="264"><tspan class="prompt">$ </tspan><tspan class="cmd">cat ./credentials.txt</tspan></text>
+    <text x="24" y="290" class="out">MSc Networking &amp; Data Comms (Kingston) · MBA (HOU)</text>
+    <text x="24" y="312" class="out">SC-200 · CyberOps Associate · MITRE ATT&amp;CK Defender · ex-Microsoft MVP</text>
+
+    <text x="24" y="350"><tspan class="prompt">$ </tspan><tspan class="cmd">./why_this_repo.sh</tspan></text>
+    <text x="24" y="376" class="out">I help enterprises strengthen their defenses — then publish the test cases I used to break my own.<tspan class="accent"> _</tspan></text>
+  </g>
+</svg>

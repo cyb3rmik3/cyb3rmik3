@@ -1,18 +1,4 @@
-$ whoami
-Michalis Michalos (cyb3rmik3) // Sr Cloud Solution Architect, Microsoft
-
-$ id
-Europe South Threat Protection Lead — SIEM & XDR / AI Security
-
-$ cat ./background.txt
-15+ years in ICT · cybersecurity since 2019 · ex-AB-CSIRT, Alpha Bank
-
-$ cat ./credentials.txt
-MSc Networking & Data Comms (Kingston) · MBA (HOU)
-SC-200 · CyberOps Associate · MITRE ATT&CK Defender · former Microsoft MVP
-
-$ cat ./why_this_repo.sh
-I help enterprises strengthen their defenses — then publish the test cases I used to break my own. _
+![terminal intro](./assets/terminal-readme.svg)
 
 ---
 
